@@ -1,0 +1,28 @@
+C:\Users\Randy\Desktop\AyudasCapacitacion\AyudasCapacitacion\bin\Debug\AyudasCapacitacion.exe.config
+C:\Users\Randy\Desktop\AyudasCapacitacion\AyudasCapacitacion\bin\Debug\AyudasCapacitacion.exe
+C:\Users\Randy\Desktop\AyudasCapacitacion\AyudasCapacitacion\bin\Debug\AyudasCapacitacion.pdb
+C:\Users\Randy\Desktop\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.csprojAssemblyReference.cache
+C:\Users\Randy\Desktop\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.Properties.Resources.resources
+C:\Users\Randy\Desktop\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.csproj.GenerateResource.cache
+C:\Users\Randy\Desktop\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.csproj.CoreCompileInputs.cache
+C:\Users\Randy\Desktop\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.exe
+C:\Users\Randy\Desktop\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.pdb
+C:\Users\Randy\Desktop\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.MDI.resources
+C:\Users\Randy\Desktop\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.frm_cliente.resources
+C:\Users\Randy\Desktop\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.frm_vehiculos.resources
+C:\Users\Randy\Desktop\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.frm_venta.resources
+C:\Users\Usuario Dell\Documents\Anderson 2\Universidad\Octavo Semestre\Analisis de Sistemas II\Capacitación Ayudas HTML\Capacitacion-Ayudas\Ayudas-RiskoConsulting\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.exe
+C:\Users\Usuario Dell\Documents\Anderson 2\Universidad\Octavo Semestre\Analisis de Sistemas II\Capacitación Ayudas HTML\Capacitacion-Ayudas\Ayudas-RiskoConsulting\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.pdb
+C:\Users\Usuario Dell\Documents\Anderson 2\Capacitación Ayudas HTML\Capacitacion-Ayudas\Ayudas-RiskoConsulting\AyudasCapacitacion\AyudasCapacitacion\bin\Debug\AyudasCapacitacion.exe.config
+C:\Users\Usuario Dell\Documents\Anderson 2\Capacitación Ayudas HTML\Capacitacion-Ayudas\Ayudas-RiskoConsulting\AyudasCapacitacion\AyudasCapacitacion\bin\Debug\AyudasCapacitacion.exe
+C:\Users\Usuario Dell\Documents\Anderson 2\Capacitación Ayudas HTML\Capacitacion-Ayudas\Ayudas-RiskoConsulting\AyudasCapacitacion\AyudasCapacitacion\bin\Debug\AyudasCapacitacion.pdb
+C:\Users\Usuario Dell\Documents\Anderson 2\Capacitación Ayudas HTML\Capacitacion-Ayudas\Ayudas-RiskoConsulting\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.csproj.AssemblyReference.cache
+C:\Users\Usuario Dell\Documents\Anderson 2\Capacitación Ayudas HTML\Capacitacion-Ayudas\Ayudas-RiskoConsulting\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.frm_venta.resources
+C:\Users\Usuario Dell\Documents\Anderson 2\Capacitación Ayudas HTML\Capacitacion-Ayudas\Ayudas-RiskoConsulting\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.frm_vehiculos.resources
+C:\Users\Usuario Dell\Documents\Anderson 2\Capacitación Ayudas HTML\Capacitacion-Ayudas\Ayudas-RiskoConsulting\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.frm_cliente.resources
+C:\Users\Usuario Dell\Documents\Anderson 2\Capacitación Ayudas HTML\Capacitacion-Ayudas\Ayudas-RiskoConsulting\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.MDI.resources
+C:\Users\Usuario Dell\Documents\Anderson 2\Capacitación Ayudas HTML\Capacitacion-Ayudas\Ayudas-RiskoConsulting\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.Properties.Resources.resources
+C:\Users\Usuario Dell\Documents\Anderson 2\Capacitación Ayudas HTML\Capacitacion-Ayudas\Ayudas-RiskoConsulting\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.csproj.GenerateResource.cache
+C:\Users\Usuario Dell\Documents\Anderson 2\Capacitación Ayudas HTML\Capacitacion-Ayudas\Ayudas-RiskoConsulting\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.csproj.CoreCompileInputs.cache
+C:\Users\Usuario Dell\Documents\Anderson 2\Capacitación Ayudas HTML\Capacitacion-Ayudas\Ayudas-RiskoConsulting\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.exe
+C:\Users\Usuario Dell\Documents\Anderson 2\Capacitación Ayudas HTML\Capacitacion-Ayudas\Ayudas-RiskoConsulting\AyudasCapacitacion\AyudasCapacitacion\obj\Debug\AyudasCapacitacion.pdb
